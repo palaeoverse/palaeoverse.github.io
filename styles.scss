@@ -1147,7 +1147,8 @@ a.module-category-link {
 // Code input
 div.sourceCode {
   border-radius: 4px;
-  overflow: hidden;
+  // https://github.com/palaeoverse/modules/issues/48
+  overflow-x: auto;
   border: 1px solid #0d725a;
 }
 
