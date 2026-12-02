@@ -179,7 +179,7 @@
     "href": "training/modules/palaeoverse/introduction-slides.html#why-palaeoverse",
     "title": "Introduction to the palaeoverse R package",
     "section": "Why palaeoverse?",
-    "text": "Why palaeoverse?\n\nAnalyses rarely go straight from raw data to results\nRoutine but essential tasks come first: checking taxonomic names, binning occurrences, reconstructing palaeogeography\nThis code is often rewritten from scratch for every project\nThis leads to duplicated effort, lost time, and ad hoc workflows that can be hard to reproduce, share, or reuse (not FAIR)\n\nPalaeobiological analyses rarely go straight from raw data to results. Most begin with routine but essential tasks, such as checking taxonomic names, binning occurrences in time or space, and reconstructing palaeogeographic distributions. The code to achieve such tasks is often rewritten from scratch for every project."
+    "text": "Why palaeoverse?\n\nAnalyses rarely go straight from raw data to results\nRoutine but essential tasks come first: checking taxonomic names, binning occurrences, reconstructing palaeogeography\nThis code is often rewritten from scratch for every project\n\n\n→ duplicated effort, lost time, and ad hoc workflows that can be hard to reproduce, share, or reuse (not FAIR)\nPalaeobiological analyses rarely go straight from raw data to results. Most begin with routine but essential tasks, such as checking taxonomic names, binning occurrences in time or space, and reconstructing palaeogeographic distributions. The code to achieve such tasks is often rewritten from scratch for every project."
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#what-does-palaeoverse-offer",
@@ -189,39 +189,53 @@
     "text": "What does palaeoverse offer?\n\n\nReusable: a few clear lines replace long, bespoke scripts\n\nReproducible: consistent function names, arguments, and outputs\n\nReadable: well-documented, tested, and peer-reviewed functions\n\nThe palaeoverse R package aims to make such efforts more reusable, reproducible, and readable by:\n\nreplacing long, bespoke scripts with a few clear lines of code\nusing consistent function names, arguments, and outputs so that scripts are easy to follow and share\nproviding well-documented, tested, and peer-reviewed functions that are transparent and robust"
   },
   {
+    "objectID": "training/modules/palaeoverse/introduction-slides.html#design-1",
+    "href": "training/modules/palaeoverse/introduction-slides.html#design-1",
+    "title": "Introduction to the palaeoverse R package",
+    "section": "Design",
+    "text": "Design\n\nThree design choices shape how palaeoverse functions look and behave:\n\nBuilt around occurrence data\nModular\nFlexible"
+  },
+  {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#built-around-occurrence-data",
     "href": "training/modules/palaeoverse/introduction-slides.html#built-around-occurrence-data",
     "title": "Introduction to the palaeoverse R package",
     "section": "Built around occurrence data",
-    "text": "Built around occurrence data\n\nMost palaeoverse functions take an occurrence data.frame as input\nEach column is a different variable (e.g. identity, age, location, formation, reference)\nEach row is a single record of something present at a particular place and time\nThat “something” is usually a taxon, but not always (in the reefs dataset, each row is a fossil reef)\n\nMost functions in palaeoverse take an occurrence data.frame as input, so they slot straight into the way many palaeobiologists already store their data.\nWhat is an occurrence dataset?\nIn an occurrence dataset, each row is a single record of something present at a particular place and time. That “something” is usually a taxon, but it does not have to be. For example, in palaeoverse’s in-built reefs dataset, each row is a fossil reef rather than a species.\nOccurrence data typically include columns describing:\n\nIdentity, what the entity represents, such as taxonomy (e.g. accepted name, genus)\nAge (e.g. maximum and minimum ages or named intervals)\nLocation (e.g. longitude and latitude)\nAdditional context (e.g. formation, collection, or reference)"
+    "text": "Built around occurrence data\nMost palaeoverse functions take an occurrence data.frame as input:\n\nEach column is a different variable (e.g. identity, age, location, formation, reference)\nEach row is a single record of something present at a particular place and time\nThat “something” is usually a taxon, but not always (in the reefs dataset, each row is a fossil reef)\n\nMost functions in palaeoverse take an occurrence data.frame as input, so they slot straight into the way many palaeobiologists already store their data.\nWhat is an occurrence dataset?\nIn an occurrence dataset, each row is a single record of something present at a particular place and time. That “something” is usually a taxon, but it does not have to be. For example, in palaeoverse’s in-built reefs dataset, each row is a fossil reef rather than a species.\nOccurrence data typically include columns describing:\n\nIdentity, what the entity represents, such as taxonomy (e.g. accepted name, genus)\nAge (e.g. maximum and minimum ages or named intervals)\nLocation (e.g. longitude and latitude)\nAdditional context (e.g. formation, collection, or reference)"
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#occurrence-data.frame",
     "href": "training/modules/palaeoverse/introduction-slides.html#occurrence-data.frame",
     "title": "Introduction to the palaeoverse R package",
     "section": "Occurrence data.frame\n",
-    "text": "Occurrence data.frame\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nr_number\nname\nformation\nsystem\nseries\ninterval\nbiota_main\nbiota_sec\nlng\nlat\ncountry\nauthors\ntitle\nyear\n\n\n\n1\nTilkideligi Tepe\n\nTriassic\nUpper Triassic\nlower Norian\nCalcisponges\nStromatoporoids\n30.3833\n37.0333\nTurkey\nRiedel, P.\nRiffbiotope im Karn und Nor (Obertrias) der Tethys: Entwicklung, Einschnitte und Diversitatsmuster. -\n1990\n\n\n2\nHydra\nPantokrator Limestone\nTriassic\nUpper Triassic\nupper Carnian\nCorals\nCalcisponges\n23.6333\n37.3833\nGreece\nSchafer, P., Senowbari-Daryan, B.\nThe Upper Triassic Pantokrator Limestone of Hydra (Greece): An example of a prograding reef complex. -\n1982\n\n\n3\nShiraho, W-Pacific\n\nNeogene\nHolocene\nRecent\nCorals\nAlgae\n124.2500\n24.3333\nPacific\nKayanne, H., Suzuki, A. & Saito, H.\nDiurnal changes in the partial pressure of carbon dioxide in coral reef water. -\n1995\n\n\n\n\n\n\nExample: built-in dataset reefs. You can see a number of different columns here such as reef number, name, formation, longitude and latitudes, and so on. However, each row represents a unique reef in space and time."
+    "text": "Occurrence data.frame\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nr_number\nname\nformation\ninterval\nbiota_main\nlng\nlat\ncountry\n\n\n\n1\nTilkideligi Tepe\n\nlower Norian\nCalcisponges\n30.3833\n37.0333\nTurkey\n\n\n2\nHydra\nPantokrator Limestone\nupper Carnian\nCorals\n23.6333\n37.3833\nGreece\n\n\n3\nShiraho, W-Pacific\n\nRecent\nCorals\n124.2500\n24.3333\nPacific\n\n\n\n\n\n\nExample: built-in dataset reefs. You can see a number of different columns here such as reef number, name, formation, longitude and latitudes, and so on. However, each row represents a unique reef in space and time."
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#modular",
     "href": "training/modules/palaeoverse/introduction-slides.html#modular",
     "title": "Introduction to the palaeoverse R package",
     "section": "Modular",
-    "text": "Modular\nEach function in palaeoverse does one job well. You can use one on its own, or chain several together into a full workflow:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(tetrapods)\n# Get time bins\nbins &lt;- time_bins(interval = \"Phanerozoic\", \n                  rank = \"stage\")\n# Bin data\nbin_time(tetrapods, bins = bins, method = \"mid\")\n# Pipe together\ntetrapods |&gt;\n  bin_time(bins = time_bins(interval = \"Phanerozoic\", \n                            rank = \"stage\"), \n           method = \"mid\")\n\nEach function in palaeoverse does one job well. You can use one on its own, or chain several together into a full workflow. For example, you could grab your Phanerozoic stage-level time bins and then bin, or put it all in one pipe."
+    "text": "Modular\nEach function in palaeoverse does one job well. You can use one on its own, or chain several together into a full workflow:\n\nlibrary(palaeoverse)\ndata(tetrapods)\n# Get time bins\nbins &lt;- time_bins(interval = \"Phanerozoic\", \n                  rank = \"stage\")\n# Bin data\nbin_time(tetrapods, bins = bins, method = \"mid\")\n# Pipe together\ntetrapods |&gt;\n  bin_time(bins = time_bins(interval = \"Phanerozoic\", \n                            rank = \"stage\"), \n           method = \"mid\")\n\nEach function in palaeoverse does one job well. You can use one on its own, or chain several together into a full workflow. For example, you could grab your Phanerozoic stage-level time bins and then bin, or put it all in one pipe."
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#flexible",
     "href": "training/modules/palaeoverse/introduction-slides.html#flexible",
     "title": "Introduction to the palaeoverse R package",
     "section": "Flexible",
-    "text": "Flexible\npalaeoverse functions are not tied to a specific source (e.g. Paleobiology Database). Column names are provided as arguments, not fixed requirements:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(tetrapods)\n# Get unique species\ntetrapods |&gt;\n  tax_unique(genus = \"genus\", \n             family = \"family\", \n             order = \"order\", \n             class = \"class\", \n             name = \"accepted_name\")\n\nFunctions in palaeoverse are not tied to a single source such as the Paleobiology Database. Column names are arguments rather than fixed requirements. Therefore, data from any source can be used with ease providing you have the right data available."
+    "text": "Flexible\npalaeoverse functions are not tied to a specific source (e.g. Paleobiology Database). Column names can be specified:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(tetrapods)\n# Get unique species\ntetrapods |&gt;\n  tax_unique(genus = \"genus\", \n             family = \"family\", \n             order = \"order\", \n             class = \"class\", \n             name = \"accepted_name\")\n\nFunctions in palaeoverse are not tied to a single source such as the Paleobiology Database. Column names are arguments rather than fixed requirements. Therefore, data from any source can be used with ease providing you have the right data available."
+  },
+  {
+    "objectID": "training/modules/palaeoverse/introduction-slides.html#applications-1",
+    "href": "training/modules/palaeoverse/introduction-slides.html#applications-1",
+    "title": "Introduction to the palaeoverse R package",
+    "section": "Applications",
+    "text": "Applications\n\n\nExploring and summarising data\nCleaning and harmonising data\nPreparing data for analyses\n\npalaeoverse can be used for a wide range of applications which feed into downstream analyses, including diversity dynamics, macroevolution, macroecology and biogeography.\nWe’ll be running through two tutorials today but here are just a few possible use cases."
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#exploring-and-summarising-data",
     "href": "training/modules/palaeoverse/introduction-slides.html#exploring-and-summarising-data",
     "title": "Introduction to the palaeoverse R package",
     "section": "Exploring and summarising data",
-    "text": "Exploring and summarising data\npalaeoverse includes functions to help users explore and understand their data better, such as calculating temporal and geographic ranges:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(tetrapods)\n# Estimate temporal range of taxa\ntetrapods |&gt;\n  # Drop NAs\n  subset(!is.na(order)) |&gt;\n  # Plot temporal range\n  tax_range_time(name = \"order\", plot = TRUE)\n\npalaeoverse includes functions to help users explore and understand their data better, such as calculating temporal and geographic ranges:"
+    "text": "Exploring and summarising data\npalaeoverse includes functions to explore and understand data better, e.g. calculating temporal ranges:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(tetrapods)\n# Estimate temporal range of taxa\ntetrapods |&gt;\n  # Drop NAs\n  subset(!is.na(order)) |&gt;\n  # Plot temporal range\n  tax_range_time(name = \"order\", plot = TRUE)\n\npalaeoverse includes functions to help users explore and understand their data better, such as calculating temporal and geographic ranges:"
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#temporal-range",
@@ -235,14 +249,14 @@
     "href": "training/modules/palaeoverse/introduction-slides.html#cleaning-and-harmonising-data",
     "title": "Introduction to the palaeoverse R package",
     "section": "Cleaning and harmonising data",
-    "text": "Cleaning and harmonising data\npalaeoverse includes functions to support the cleaning and harmonising of data such as removing duplicates and checking taxonomic names:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(tetrapods)\n# Check for potential misspellings\ntax_check(tetrapods, name = \"genus\")$synonyms\n\n  group     greater     lesser count_greater count_lesser\n1     D Dvinosaurus Dinosaurus            23            2\n2     V   Varanopus   Varanops             5            3\n\n\npalaeoverse includes functions to support the cleaning and harmonising of data such as removing duplicates and checking taxonomic names:"
+    "text": "Cleaning and harmonising data\npalaeoverse includes functions to clean and harmonise data, e.g. checking taxonomic names:\n\nlibrary(palaeoverse)\ndata(tetrapods)\n# Check for potential misspellings\ntax_check(tetrapods, name = \"genus\")$synonyms\n\n  group     greater     lesser count_greater count_lesser\n1     D Dvinosaurus Dinosaurus            23            2\n2     V   Varanopus   Varanops             5            3\n\n\npalaeoverse includes functions to support the cleaning and harmonising of data such as removing duplicates and checking taxonomic names:"
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#preparing-data-for-analyses",
     "href": "training/modules/palaeoverse/introduction-slides.html#preparing-data-for-analyses",
     "title": "Introduction to the palaeoverse R package",
     "section": "Preparing data for analyses",
-    "text": "Preparing data for analyses\npalaeoverse includes functions to prepare data for analyses, such as estimating palaeocoordinates and binning data:\n\n# Load library and data\nlibrary(palaeoverse)\ndata(reefs)\n# Generate equal-area latitudinal bins\nbins &lt;- lat_bins_area(n = 12)\nhead(bins, n = 3)\n\n  bin      min      mid      max         area  area_prop\n1   1 56.44269 73.22135 90.00000 4.250537e+13 0.08333333\n2   2 41.81031 49.12650 56.44269 4.250537e+13 0.08333333\n3   3 30.00000 35.90516 41.81031 4.250537e+13 0.08333333\n\n# Bin data\nbinned_reefs &lt;- bin_lat(reefs, bins = bins)\n\npalaeoverse includes functions to prepare data for analyses, such as estimating palaeocoordinates and binning data:"
+    "text": "Preparing data for analyses\npalaeoverse includes functions to prepare data for analyses, e.g. binning data:\n\nlibrary(palaeoverse)\ndata(reefs)\n# Generate equal-area latitudinal bins\nbins &lt;- lat_bins_area(n = 12)\nhead(bins, n = 3)\n\n  bin      min      mid      max         area  area_prop\n1   1 56.44269 73.22135 90.00000 4.250537e+13 0.08333333\n2   2 41.81031 49.12650 56.44269 4.250537e+13 0.08333333\n3   3 30.00000 35.90516 41.81031 4.250537e+13 0.08333333\n\n# Bin data\nbinned_reefs &lt;- bin_lat(reefs, bins = bins)\n\npalaeoverse includes functions to prepare data for analyses, such as estimating palaeocoordinates and binning data:"
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#so-what-is-palaeoverse",
@@ -252,11 +266,18 @@
     "text": "So, what is palaeoverse?\n\n\nThink of palaeoverse as the bridge between raw occurrence data and the analytical methods you want to apply.\n\nThink of palaeoverse as the bridge between raw occurrence data and the analytical methods you want to apply."
   },
   {
+    "objectID": "training/modules/palaeoverse/introduction-slides.html#getting-help-1",
+    "href": "training/modules/palaeoverse/introduction-slides.html#getting-help-1",
+    "title": "Introduction to the palaeoverse R package",
+    "section": "Getting help",
+    "text": "Getting help\n\n\nEveryone gets stuck with new tools, and knowing where to look for help is a key skill\n\npalaeoverse has several layers of support, from built-in documentation to community help\n\nEveryone gets stuck with using new tools from time-to-time, and knowing where to look for help is one of the most useful skills to develop. As with most R packages, palaeoverse has several layers of support, from built-in documentation to wider community support."
+  },
+  {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#package-website",
     "href": "training/modules/palaeoverse/introduction-slides.html#package-website",
     "title": "Introduction to the palaeoverse R package",
     "section": "Package website",
-    "text": "Package website\npalaeoverse.palaeoverse.org hosts:\n\ndocumentation for every function\nvignettes (tutorials) showing example applications\nupdates on new releases\nSearchable, and often easier to navigate than R help pages\n\nThe palaeoverse website (https://palaeoverse.palaeoverse.org) hosts documentation for every function available, as well as vignettes (tutorials) demonstrating possible applications, and updates on new releases. It is a searchable resource and can be easier to navigate than the help pages in R."
+    "text": "Package website\n\npalaeoverse.palaeoverse.org hosts:\n\ndocumentation for every function\nvignettes (tutorials) showing example applications\nupdates on new releases\n\nSearchable, and often easier to navigate than R help pages\nThe palaeoverse website (https://palaeoverse.palaeoverse.org) hosts documentation for every function available, as well as vignettes (tutorials) demonstrating possible applications, and updates on new releases. It is a searchable resource and can be easier to navigate than the help pages in R."
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#section",
@@ -270,14 +291,21 @@
     "href": "training/modules/palaeoverse/introduction-slides.html#still-stuck",
     "title": "Introduction to the palaeoverse R package",
     "section": "Still stuck?",
-    "text": "Still stuck?\n\n\nGitHub: search existing issues to see if your problem has been addressed\nCan’t find an answer? Open an issue with a minimal reproducible example (see reprex guidance)\n\nZulip: new to GitHub? Join our Zulip and create a topic under “Help”\n\nIf you are familiar with GitHub, you can search existing issues in the palaeoverse repository to see whether someone has previously encountered the issue you are facing and whether it has already been addressed. If you cannot find an answer, you are welcome to open an issue and include a minimal reproducible example.\nGitHub can be a daunting place if you have not used it before. You are welcome to join our Zulip and create a topic under “Help”."
+    "text": "Still stuck?\n\n\n\nGitHub:\n\nSearch existing issues to see if your problem has been addressed\nCan’t find an answer? Open an issue with a minimal reproducible example (see reprex guidance)\n\n\n\n\n\n\nZulip: new to GitHub? Join our Zulip and create a topic under “Help”\n\nIf you are familiar with GitHub, you can search existing issues in the palaeoverse repository to see whether someone has previously encountered the issue you are facing and whether it has already been addressed. If you cannot find an answer, you are welcome to open an issue and include a minimal reproducible example.\nGitHub can be a daunting place if you have not used it before. You are welcome to join our Zulip and create a topic under “Help”."
   },
   {
     "objectID": "training/modules/palaeoverse/introduction-slides.html#section-1",
     "href": "training/modules/palaeoverse/introduction-slides.html#section-1",
     "title": "Introduction to the palaeoverse R package",
     "section": "",
-    "text": "You can join palaeoverse’s Zulip and ask for help if you are still stuck after reading the package documentation."
+    "text": "You can join Palaeoverse’s Zulip and ask for help if you are still stuck after reading the package documentation."
+  },
+  {
+    "objectID": "training/modules/palaeoverse/introduction-slides.html#now-lets-get-coding-1",
+    "href": "training/modules/palaeoverse/introduction-slides.html#now-lets-get-coding-1",
+    "title": "Introduction to the palaeoverse R package",
+    "section": "Now, let’s get coding!",
+    "text": "Now, let’s get coding!\n\n…starting with installing palaeoverse:\n\ninstall.packages(\"palaeoverse\")\n\n\n\n\nTutorial 1: Phanerozoic reefs: Investigate latitudinal trends in Phanerozoic reefs.\n\nTutorial 2: Tetrapod biodiversity: Explore alpha diversity and geographic range size in Carboniferous and Permian tetrapods."
   },
   {
     "objectID": "training/modules/palaeoverse/index.html",
