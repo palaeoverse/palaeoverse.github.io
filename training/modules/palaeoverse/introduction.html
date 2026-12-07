@@ -359,10 +359,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   
 
 
-</header><p><a href="https://github.com/palaeoverse/modules/blob/main/palaeoverse/introduction.qmd" target="_blank" style="color: #90989f;"><i class="bi bi-github"></i> View source file</a></p>
-<!-- ENSURE THAT THIS DOCUMENT FOLLOWS THE MODULE STRUCTURE DESCRIBED IN THE GUIDELINES -->
-<!-- https://docs.google.com/document/d/16cxSA2bA1MnrnpzmN2yzJNCwJVO7Hm5ceyz10sCmnzY/edit?tab=t.0 -->
-<section id="why-use-palaeoverse" class="level1" data-number="1"><h1 data-number="1">
+</header><div id="source-link" class="toc-actions"><ul><li><a href="https://github.com/palaeoverse/modules/blob/main/palaeoverse/introduction.qmd" class="toc-action" target="_blank"><i class="bi bi-github"></i>View source file</a></li></ul></div>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("TOC")?.appendChild(document.getElementById("source-link"));
+  });
+</script><!-- ENSURE THAT THIS DOCUMENT FOLLOWS THE MODULE STRUCTURE DESCRIBED IN THE GUIDELINES --><!-- https://docs.google.com/document/d/16cxSA2bA1MnrnpzmN2yzJNCwJVO7Hm5ceyz10sCmnzY/edit?tab=t.0 --><section id="why-use-palaeoverse" class="level1" data-number="1"><h1 data-number="1">
 <span class="header-section-number">1</span> Why use palaeoverse</h1>
 <p>Large datasets of fossil occurrences, often downloaded from online community-maintained databases (e.g.&nbsp;<a href="https://paleobiodb.org/#/">the Paleobiology Database</a>), are a vital resource for understanding broad-scale evolutionary patterns, such as how biodiversity has changed through time and space. Such datasets, however, are often messy and must be ‘cleaned’ of inaccurate, incomplete, or duplicate data prior to analysis (see ‘ten rules’ <a href="https://doi.org/10.1111/pala.70028">Jones et al., 2025</a>), as well as prepared and structured in a way that is suitable for the analysis being implemented.</p>
 <p>Most palaeobiological analyses begin with routine but essential tasks, such as cleaning data, checking taxonomic names, binning occurrences in time or space, and reconstructing palaeogeographic distributions. The code to achieve such tasks is often rewritten from scratch for every project.</p>
