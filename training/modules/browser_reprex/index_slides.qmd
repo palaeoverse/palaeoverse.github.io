@@ -4,7 +4,7 @@ description: ""
 author:
   - Etienne Bacher
   - Niklas Hohmann
-date: "`r Sys.Date()`"
+date: "2026-11-16"
 brand: _brand/_brand.yml
 format:
   revealjs:

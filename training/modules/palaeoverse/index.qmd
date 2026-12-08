@@ -4,7 +4,7 @@ description: "Explore, prepare, and visualise your data with the palaeoverse R p
 author:
   - Lewis A. Jones
   - Bethany J. Allen
-date: last-modified
+date: "2026-11-20"
 categories: [r, data-preparation, data-exploration, data-visualisation]
 difficulty: Beginner
 image: img/palaeoverse-logo.png

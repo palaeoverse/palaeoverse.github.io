@@ -23,6 +23,7 @@ editor:
   markdown:
     wrap: 72
 required-packages: false
+date: "2026-12-02"
 ---
 
 ```{r}

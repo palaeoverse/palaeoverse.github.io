@@ -4,7 +4,7 @@ description: "Some good practices and useful tools to debug R code."
 author:
   - Etienne Bacher
   - Niklas Hohmann
-date: "`r Sys.Date()`"
+date: "2026-12-07"
 categories: [r]
 difficulty: Intermediate
 toc: true

@@ -4,7 +4,7 @@ description: "How did the latitudinal distribution of reefs change through time?
 author:
   - Lewis A. Jones
   - Bethany J. Allen
-date: last-modified
+date: "2026-12-08"
 categories: [r, data, explore, prepare]
 difficulty: Beginner
 image: img/palaeoverse-logo.png
@@ -484,7 +484,7 @@ Note, the first time we use `palaeorotate()` in each new session with `method = 
 head(reefs)
 ```
 
-When multiple models are called, the name of the model is added as a suffix to "p_lng_*"" and "p_lat_*".
+When multiple models are called, the name of the model is added as a suffix to "p_lng_*" and "p_lat_*".
 
 ::: {.callout-caution}
 ## Exercise 6: How far did the reefs move?

@@ -4,7 +4,7 @@ description: "How diverse were tetrapods in the Palaeozoic, and how was this div
 author:
   - Bethany J. Allen
   - Lewis A. Jones
-date: last-modified
+date: "2026-11-19"
 categories: [r, data, explore, prepare]
 difficulty: Beginner
 image: img/palaeoverse-logo.png
