@@ -38,13 +38,23 @@ jobs:
         shell: Rscript {0}
         run: |
           # Clone palaeoverse/modules
+          # Use `--filter=blob:none` instead of `--depth=1` because we want the 
+          # last file contents but also the full history so that sync_dates.r 
+          # can read when each file was modified for the last time.
           dest <- "training/modules"
           tmp <- tempfile("modules-")
           dir.create(tmp)
-          if (system2("git", c("clone", "--depth", "1",
+          if (system2("git", c("clone", "--filter=blob:none",
                 "https://github.com/palaeoverse/modules.git", tmp)) != 0L) {
             stop("Failed to clone palaeoverse/modules")
           }
+
+          # Set each module's `date:` to the date of its last commit
+          owd <- setwd(tmp)
+          if (system2("Rscript", file.path(owd, ".github/sync_dates.r")) != 0L) {
+            stop("Failed to run sync_dates.r")
+          }
+          setwd(owd)
 
           # Upstream modules = top-level directories only (loose files such as
           # README.md / LICENSE.md and the repo's own .git/.github are ignored).
