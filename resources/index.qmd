@@ -8,10 +8,12 @@ execute:
   echo: false
   message: false
   warning: false
+engine: knitr
 ---
 
 <!-- Custom CSS for the resources table -->
-```{css}
+```{=html}
+<style>
 .rt-td-inner > a {
   color: inherit !important;
 }
@@ -111,6 +113,7 @@ the rows. */
   padding-left: 5%;
   padding-right: 5%;
 }
+</style>
 ```
 
 
