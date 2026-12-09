@@ -1,0 +1,38 @@
+$-- Links and images must be markdown (not raw HTML) so that q2 rewrites
+$-- `.qmd` targets to `.html` and copies the images.
+::: {.modules-grid}
+$for(items)$
+$-- `it.image` is project-relative, hence the leading `/`. Empty alt text: the
+$-- image is decorative (the title follows) and keeps it from becoming a figure.
+::: {.module-card $if(it.extra.difficulty)$data-difficulty="$it.extra.difficulty/lowercase$"$endif$ data-categories="$for(it.categories)$$it/lowercase$$sep$|$endfor$"}
+$if(it.image)$
+![](/$it.image$){.module-card-img}
+$else$
+![](/_brand/logos/logo.png){.module-card-img .module-card-img-placeholder}
+$endif$
+
+::: {.module-card-body}
+$if(it.extra.difficulty)$
+[$it.extra.difficulty$]{.module-difficulty .difficulty-$it.extra.difficulty/lowercase$}
+$endif$
+
+### [$it.title$]($it.path$){.stretched-link} {.module-card-title}
+
+$if(it.description)$
+[$it.description$]{.module-card-desc}
+$endif$
+
+$if(it.categories)$
+::: {.module-card-cats}
+$for(it.categories)$[$it$]{.module-cat}$sep$ $endfor$
+:::
+$endif$
+:::
+:::
+
+$endfor$
+:::
+
+```{=html}
+<p class="modules-empty" hidden>No modules match the selected filters.</p>
+```
