@@ -13,10 +13,6 @@ diagnostics:
     level: off
     reason: "raw HTML in markdown is intentional across the site"
 
-# the generated sidebars; Quarto reads this after pre-render runs
-metadata-files:
-  - _sidebars.yml
-
 website:
   repo-url: https://github.com/palaeoverse/palaeoverse.github.io
   repo-actions: [edit]
@@ -42,6 +38,7 @@ website:
 
   navbar:
     pinned: true
+    title: false
     logo: _brand/logos/logo-text.png
 
     right:
