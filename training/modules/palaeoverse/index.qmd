@@ -4,7 +4,6 @@ description: "Explore, prepare, and visualise your data with the palaeoverse R p
 author:
   - Lewis A. Jones
   - Bethany J. Allen
-date: "2026-11-20"
 categories: [r, data-preparation, data-exploration, data-visualisation]
 difficulty: Beginner
 image: img/palaeoverse-logo.png
@@ -22,6 +21,7 @@ editor:
   markdown:
     wrap: 72
 required-packages: false
+date: "2026-12-10"
 ---
 
 <!-- ENSURE THAT THIS DOCUMENT FOLLOWS THE MODULE STRUCTURE DESCRIBED IN THE GUIDELINES -->
