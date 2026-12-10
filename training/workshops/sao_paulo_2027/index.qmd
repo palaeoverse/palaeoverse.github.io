@@ -1,0 +1,11 @@
+---
+title: "Workshop in Sao Paulo -- 15-19 February 2027"
+---
+
+Hello
+
+---
+
+<div class="hero-buttons">
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhxCJbZc5VOSmHaPqMwU9UR6f6qMRCQuBX30li0b9YbsOycQ/viewform" id="mentorship-btn" class="landing-page-btn" target="_blank">Apply for this workshop <i class="bi bi-box-arrow-up-right"></i></a>
+</div>
