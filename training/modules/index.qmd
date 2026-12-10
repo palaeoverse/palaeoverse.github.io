@@ -6,7 +6,8 @@ listing:
   # each module's main page
   contents: ["*/index.qmd", "!*/*/index.qmd"]
   sort: "date desc"
-  template: listing-template.ejs
+  type: custom
+  template: listing.template
   fields: [title, description, image, date, categories, difficulty, path]
   feed: true
 resources:

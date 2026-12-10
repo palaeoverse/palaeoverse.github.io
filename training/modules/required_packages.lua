@@ -24,7 +24,8 @@ function Pandoc(doc)
   if quarto.doc.is_format("revealjs") or quarto.doc.input_file == quarto.utils.resolve_path("index.qmd") then return nil end
   if doc.meta["required-packages"] == false then return nil end
 
-  local ok, out = pcall(pandoc.pipe, quarto.paths.rscript(), { "-", quarto.doc.input_file }, detect)
+  local rscript = quarto.paths.rscript and quarto.paths.rscript() or "Rscript"
+  local ok, out = pcall(pandoc.pipe, rscript, { "-", quarto.doc.input_file }, detect)
   if not ok then
     quarto.log.warning("required_packages: could not detect packages: " .. tostring(out))
     return nil
@@ -34,12 +35,10 @@ function Pandoc(doc)
   for pkg in out:gmatch("[^\r\n]+") do pkgs[#pkgs + 1] = '"' .. pkg .. '"' end
   if #pkgs == 0 then return nil end
 
-  local callout = quarto.Callout({
-    type     = "note",
-    title    = "Packages used in this module",
-    collapse = true,
-    content  = { pandoc.CodeBlock("install.packages(c(" .. table.concat(pkgs, ", ") .. "))", { class = "r" }) }
-  })
+  local callout = pandoc.Div(
+    { pandoc.CodeBlock("install.packages(c(" .. table.concat(pkgs, ", ") .. "))", { class = "r" }) },
+    { class = "callout-note", title = "Packages used in this module", collapse = "true" }
+  )
   doc.blocks:insert(1, callout)
   return doc
 end

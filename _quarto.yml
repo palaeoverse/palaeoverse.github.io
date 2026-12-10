@@ -1,3 +1,5 @@
+quarto-required: "^2"
+
 project:
   type: website
   resources:
@@ -6,9 +8,10 @@ project:
   # build a sidebar for each module with a _sidebar.yml (see sync_sidebars.r)
   pre-render: sync_sidebars.r training/modules
 
-# the generated sidebars; Quarto reads this after pre-render runs
-metadata-files:
-  - _sidebars.yml
+diagnostics:
+  Q-2-9:
+    level: off
+    reason: "raw HTML in markdown is intentional across the site"
 
 website:
   repo-url: https://github.com/palaeoverse/palaeoverse.github.io
@@ -24,18 +27,18 @@ website:
   page-footer:
     border: false
     center: >
-      Copyright 2026, Palaeoverse &nbsp; &middot;&nbsp;
+      <span>Copyright 2026, Palaeoverse &nbsp; &middot;&nbsp;
       <a href="https://github.com/palaeoverse" target="_blank"><i class="bi bi-github"></i></a>&nbsp;&nbsp;
       <a href="https://bsky.app/profile/palaeoverse.bsky.social" target="_blank"><i class="bi bi-bluesky"></i></a>&nbsp;&nbsp;
       <a href="https://www.linkedin.com/company/palaeoverse" target="_blank"><i class="bi bi-linkedin"></i></a>&nbsp;&nbsp;
       <a href="https://www.instagram.com/palaeoverse/" target="_blank"><i class="bi bi-instagram"></i></a>&nbsp;&nbsp;
       <a href="https://www.youtube.com/@ThePalaeoverse" target="_blank"><i class="bi bi-youtube"></i></a>&nbsp;&nbsp;
-       &middot;&nbsp; <a href="mailto:info@palaeoverse.org">Contact us</a>
-
-      Supported by the <a class="footer-sponsor" href="https://www.software.ac.uk/" target="_blank">Institute for Research Software</a> (2026–2028)
+       &middot;&nbsp; <a href="mailto:info@palaeoverse.org">Contact us</a></span>
+      <span class="footer-sponsor-line">Supported by the <a class="footer-sponsor" href="https://www.software.ac.uk/" target="_blank">Institute for Research Software</a> (2026–2028)</span>
 
   navbar:
     pinned: true
+    title: false
     logo: _brand/logos/logo-text.png
 
     right:
@@ -103,6 +106,8 @@ website:
         href: https://www.youtube.com/@ThePalaeoverse
         aria-label: YouTube
         target: _blank
+
+brand: _brand/_brand.yml
 
 format:
   html:

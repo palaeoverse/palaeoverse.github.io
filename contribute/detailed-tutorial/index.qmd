@@ -184,7 +184,7 @@ Commit all your changes to your branch, and then push your branch. On the GitHub
 
 ![](make_pr.gif){fig-alt="A gif that shows the process to make a pull request. Starting from RStudio, in the 'Git' pane, the user toggles the tickbox for modified files, and clicks on the 'Commit' button, which opens a modal. In this modal, the user writes 'my message', then clicks on 'Commit', which opens a second modal. After closing this second modal, the user clicks on push. The user then goes to Github, where a yellow tooltip suggests opening a pull request."}
 
-You will need to add a title and a PR description. Prepare a concise description that explains the new feature or the bug fix. Note that if this PR is related to an issue, you can add "Fixes #[ISSUE NUMBER]" or "Closes #1234" in the PR description (not the PR title) to automatically link the issue and PR, which will also close the issue 1234 when the PR is merged.
+You will need to add a title and a PR description. Prepare a concise description that explains the new feature or the bug fix. Note that if this PR is related to an issue, you can add "Fixes #\[ISSUE NUMBER\]" or "Closes #1234" in the PR description (not the PR title) to automatically link the issue and PR, which will also close the issue 1234 when the PR is merged.
 
 Once this is done, you can open the pull request. This triggers a list of automated checks to run tests, check formatting, etc. Some of these checks will post an automated comment in case of failure, explaining the issue and how to solve it. If this is not the case, you will need to open their logs and investigate why they fail (feel free to ask for help if you cannot figure out the cause of failure).
 
