@@ -58,5 +58,16 @@ Palaeoverse maintains a [Code of Conduct](https://palaeoverse.org/about/code-of-
 ---
 
 <div class="hero-buttons">
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhxCJbZc5VOSmHaPqMwU9UR6f6qMRCQuBX30li0b9YbsOycQ/viewform" id="mentorship-btn" class="landing-page-btn" target="_blank">Apply for the mentorship scheme <i class="bi bi-box-arrow-up-right"></i></a>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhxCJbZc5VOSmHaPqMwU9UR6f6qMRCQuBX30li0b9YbsOycQ/viewform" id="mentorship-btn" class="landing-page-btn disabled" aria-disabled="true" target="_blank">Apply for the mentorship scheme <i class="bi bi-box-arrow-up-right"></i></a>
 </div>
+
+```{=html}
+<style>
+.landing-page-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+</style>
+```
+
+*This round of applications is now closed.*
