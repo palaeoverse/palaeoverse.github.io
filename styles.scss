@@ -60,7 +60,9 @@ div.sidebar-menu-container>ul>li.sidebar-item {
 }
 
 // Sponsor line: full-width row below the copyright line and "Edit this page".
-.nav-footer-center>p+p {
+// `<br>` has no effect here since the footer is a flex container.
+.nav-footer-center .footer-sponsor-line {
+  display: block;
   flex-basis: 100%;
   order: 1;
   text-align: center;
@@ -1028,6 +1030,8 @@ h2 {
 .module-card {
   display: flex;
   flex-direction: column;
+  // Anchors the title's `.stretched-link`, which makes the whole card clickable
+  position: relative;
   overflow: hidden;
   border-radius: 16px;
   background: $brand-light-blue;
@@ -1040,6 +1044,12 @@ h2 {
     transform: translateY(-3px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     text-decoration: none;
+  }
+
+  // The listing template is markdown, so inline elements come wrapped in <p>:
+  // unwrap them so they stay flex items of the card.
+  p {
+    display: contents;
   }
 }
 
@@ -1070,6 +1080,11 @@ h2 {
 .module-card-title {
   margin: 0;
   font-size: 1.15rem;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 }
 
 .module-card-desc {
