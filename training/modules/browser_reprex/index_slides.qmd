@@ -4,7 +4,6 @@ description: ""
 author:
   - Etienne Bacher
   - Niklas Hohmann
-date: "2026-11-16"
 brand: _brand/_brand.yml
 format:
   revealjs:
@@ -23,6 +22,7 @@ execute:
 editor:
   markdown:
     wrap: 72
+date: "2026-12-10"
 ---
 
 ## Objectives
