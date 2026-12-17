@@ -1,0 +1,53 @@
+---
+title: "Computational Skills and Open Science in Palaeontology, Evolutionary Biology, and Ecology"
+---
+
+## Overview
+
+We are running a five-day, in-person workshop aimed at building foundational computational skills among researchers in Palaeontology, Evolutionary Biology, Ecology, and closely related disciplines. Over the course of the week, we will equip participants with practical, transferable computational and open science skills (see content below), that are directly applicable to their research, including programming in R.
+
+The workshop is entirely **free to attend** (thanks to support from the [Institute for Research Software](https://www.software.ac.uk)) and will be taught by members of the Palaeoverse team: Dr Pedro Godoy, Dr Bruna Farina, Dr Lewis Jones, Dr Erin Dillon, Dr Etienne Bacher, and Dr Cecily Nicholl. If you will have to pay for accommodation and/or transport (outside of a reasonable commute) to attend the workshop, we anticipate being able to fund 4–8 applications, with a maximum value of $R3,500 awarded to each applicant (see registration form).
+
+
+## Where
+
+Instituto de Biociências, Universidade de São Paulo (IB-USP), Brazil.
+
+## When
+
+15<sup>th</sup>–19<sup>th</sup> February, 2027
+
+## Other important information
+
+- The workshop will admit 50 attendees on a first come, first served basis.
+- The workshop will be delivered in English.
+- The workshop is hands-on, so participants are expected to bring their own laptop. Setup instructions for R and RStudio will be sent by email prior to the workshop.
+- Graduate students at USP can take this workshop as a credit-bearing (discipline BIZ 5803, 2 credits) in the Graduate Program in Zoology. To obtain the credits, you must both enroll in the discipline (through the Janus system, following the enrolment calendar at [https://pos.ib.usp.br/matricula/calendario](https://pos.ib.usp.br/matricula/calendario)) and register for the workshop using the form below.
+
+## Who this workshop is suitable for
+
+This workshop is aimed at those who have no, or minimal experience programming in R, and who are looking to develop basic skills in this language that can then be built upon to help solve complex palaeobiological questions. 
+
+Registration is open to undergraduate students, graduate students, postdoctoral researchers, and faculty in Palaeontology or related fields, including those from external institutions.
+
+## Content (subject to minor changes)
+
+**Day 1:** Getting started with R (R basics, RStudio, project management, intro to tidyverse)
+
+**Day 2:** Working with fossil occurrence data (intro to palaeoverse, data acquisition, prep, cleaning, exploration)
+
+**Day 3:** Data Visualisation with R (data viz, ggplot2, harmonisation, documentation)
+
+**Day 4:** Open Science Principles & GitHub (version control, GitHub, collaboration, FAIR/CARE, archiving)
+
+**Day 5:** Hands-on practice & project presentations
+
+## How to apply
+
+Please fill out the form provided in the link below. Registrations to attend the workshop will close on **January 31st, 2027, 17:00 UTC, or once 50 registrations have been submitted**. The deadline for travel grants (see form) is **January 15th, 2027, 17:00 UTC**.
+
+Palaeoverse maintains a [Code of Conduct](https://palaeoverse.org/about/code-of-conduct/) to establish expectations of behaviour for all events and community spaces we operate, including the Palaeoverse Workshops. We therefore ask all applicants to familiarise themselves with its content before submission.
+
+<div class="hero-buttons">
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1NgDdhM7ZZtIdHim5JRJUBUOuuCHoonnoVh3xSTk-axSxtg/viewform" class="landing-page-btn" target="_blank">Apply for this workshop <i class="bi bi-box-arrow-up-right"></i></a>
+</div>
