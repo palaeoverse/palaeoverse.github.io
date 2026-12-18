@@ -5,7 +5,13 @@ listing:
   id: workshops
   contents: ["*/index.qmd", "!*/*/index.qmd"]
   type: table
-  fields: ["title"]
+  fields: ["start-date", "title"]
+  field-display-names:
+    start-date: "Start date"
+  field-types:
+    start-date: date
+  date-format: "D MMMM YYYY"
+  sort: "start-date asc"
   sort-ui: false
   filter-ui: false
 ---

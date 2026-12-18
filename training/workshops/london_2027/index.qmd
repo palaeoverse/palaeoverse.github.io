@@ -1,0 +1,20 @@
+---
+title: "Workshop at University College London, United Kingdom"
+start-date: "2027-08-09"
+---
+
+## Overview
+
+We are running a five-day, in-person workshop aimed at building foundational computational skills among researchers in Palaeontology, Evolutionary Biology, Ecology, and closely related disciplines. Over the course of the week, we will equip participants with practical, transferable computational and open science skills that are directly applicable to their research, including programming in R.
+
+## Where
+
+University College London, London, United Kingdom.
+
+## When
+
+9<sup>th</sup> -- 13<sup>th</sup> August, 2027
+
+## Details coming soon
+
+More information about this workshop, including its content and how to register, will be available soon.

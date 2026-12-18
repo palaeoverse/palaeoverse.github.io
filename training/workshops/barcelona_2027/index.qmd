@@ -1,0 +1,20 @@
+---
+title: "Workshop at Institut de Ciències del Mar, Barcelona, Spain"
+start-date: "2027-05-17"
+---
+
+## Overview
+
+We are running a five-day, in-person workshop aimed at building foundational computational skills among researchers in Palaeontology, Evolutionary Biology, Ecology, and closely related disciplines. Over the course of the week, we will equip participants with practical, transferable computational and open science skills that are directly applicable to their research, including programming in R.
+
+## Where
+
+Institut de Ciències del Mar, Barcelona, Spain.
+
+## When
+
+17<sup>th</sup> -- 21<sup>th</sup> May, 2027
+
+## Details coming soon
+
+More information about this workshop, including its content and how to register, will be available soon.

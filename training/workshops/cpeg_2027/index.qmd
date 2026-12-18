@@ -1,0 +1,20 @@
+---
+title: "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom"
+start-date: "2027-08-02"
+---
+
+## Overview
+
+We are running an introductory workshop on R and RStudio as part of the CPEG 2027 conference. It is aimed at researchers with no, or minimal, experience in programming who want to get started with R for their research.
+
+## Where
+
+University College London, London, United Kingdom.
+
+## When
+
+2<sup>nd</sup> August, 2027
+
+## Details coming soon
+
+More information about this workshop, including its content and how to register, will be available soon.
