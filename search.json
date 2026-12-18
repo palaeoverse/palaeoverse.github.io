@@ -109,7 +109,7 @@
     "href": "events/index.html#future-events",
     "title": "Our events",
     "section": "Future events",
-    "text": "Future events\n\n\n\nLecture SeriesIntroducing 'phylodisc', a toolkit for handling discrete phylogenetic data and estimating homoplasy in RJanuary 28, 2027  · 15:00 UTC  Lizzy Steell More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyFebruary 15–19, 2027   Instituto de Biociências, São Paulo, Brazil More info\nLecture SeriesConservation palaeobiology in marine ecosystemsFebruary 25, 2027  · 15:00 UTC  Rafal Nawrot More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyMay 17–21, 2027   Institut de Ciències del Mar, Barcelona, Spain More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyJune 07–11, 2027   University of Edinburgh, Edinburgh, United Kingdom More info\nWorkshopCPEG 2027 - Introduction to R and RStudioAugust 02, 2027   University College London, London, United Kingdom More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyAugust 09–13, 2027   University College London, London, United Kingdom More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyOctober 11–15, 2027   Nanjing University, Nanjing, China More info\n\nNo events match the selected filters."
+    "text": "Future events\n\n\n\nLecture SeriesIntroducing 'phylodisc', a toolkit for handling discrete phylogenetic data and estimating homoplasy in RJanuary 28, 2027  · 15:00 UTC  Lizzy Steell More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyFebruary 15–19, 2027   Instituto de Biociências, São Paulo, Brazil More info\nLecture SeriesConservation palaeobiology in marine ecosystemsFebruary 25, 2027  · 15:00 UTC  Rafal Nawrot More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyMay 17–21, 2027   Institut de Ciències del Mar, Barcelona, Spain More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyJune 07–11, 2027   University of Edinburgh, Edinburgh, United Kingdom More info\nWorkshopGetting Started with R, RStudio, and GitHub for Reproducible ResearchAugust 02, 2027   5th Crossing the Palaeontological–Ecological Gap Meeting, University College London, London, United Kingdom More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyAugust 09–13, 2027   University College London, London, United Kingdom More info\nWorkshopComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and EcologyOctober 11–15, 2027   Nanjing University, Nanjing, China More info\n\nNo events match the selected filters."
   },
   {
     "objectID": "events/index.html#past-events",
@@ -1267,35 +1267,35 @@
   {
     "objectID": "training/workshops/cpeg_2027/index.html",
     "href": "training/workshops/cpeg_2027/index.html",
-    "title": "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom",
+    "title": "Getting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom",
     "section": "",
-    "text": "We are running an introductory workshop on R and RStudio as part of the CPEG 2027 conference. It is aimed at researchers with no, or minimal, experience in programming who want to get started with R for their research."
+    "text": "We are running an introductory workshop on R, RStudio, and GitHub as part of the 5th Crossing the Palaeontological–Ecological Gap (CPEG) Meeting and 4th Conservation Paleobiology Symposium (CPS). It is aimed at researchers with little or no programming experience who want to start using R in their research and build reproducible workflows from the outset. Participants will learn the basics of writing and running code in R, organising their work in RStudio, and using GitHub to version-control and share their projects."
   },
   {
     "objectID": "training/workshops/cpeg_2027/index.html#overview",
     "href": "training/workshops/cpeg_2027/index.html#overview",
-    "title": "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom",
+    "title": "Getting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom",
     "section": "",
-    "text": "We are running an introductory workshop on R and RStudio as part of the CPEG 2027 conference. It is aimed at researchers with no, or minimal, experience in programming who want to get started with R for their research."
+    "text": "We are running an introductory workshop on R, RStudio, and GitHub as part of the 5th Crossing the Palaeontological–Ecological Gap (CPEG) Meeting and 4th Conservation Paleobiology Symposium (CPS). It is aimed at researchers with little or no programming experience who want to start using R in their research and build reproducible workflows from the outset. Participants will learn the basics of writing and running code in R, organising their work in RStudio, and using GitHub to version-control and share their projects."
   },
   {
     "objectID": "training/workshops/cpeg_2027/index.html#where",
     "href": "training/workshops/cpeg_2027/index.html#where",
-    "title": "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom",
+    "title": "Getting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom",
     "section": "Where",
     "text": "Where\nUniversity College London, London, United Kingdom."
   },
   {
     "objectID": "training/workshops/cpeg_2027/index.html#when",
     "href": "training/workshops/cpeg_2027/index.html#when",
-    "title": "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom",
+    "title": "Getting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom",
     "section": "When",
     "text": "When\n2nd August, 2027"
   },
   {
     "objectID": "training/workshops/cpeg_2027/index.html#details-coming-soon",
     "href": "training/workshops/cpeg_2027/index.html#details-coming-soon",
-    "title": "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom",
+    "title": "Getting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom",
     "section": "Details coming soon",
     "text": "Details coming soon\nMore information about this workshop, including its content and how to register, will be available soon."
   },
@@ -1374,7 +1374,7 @@
     "href": "training/workshops/index.html",
     "title": "Workshops",
     "section": "",
-    "text": "We organise in-person and online workshops covering a wide range of topics such as:\n\nUsing the Palaeoverse R packages\nData visualisation with ggplot2\nDebugging R code\nDeveloping your own R packages\n\nWe have workshops designed for all experience levels, from complete beginners who are learning R for the first time, to experienced users who are looking to develop new skills. To date, we have trained more than 150 researchers and continue to expand our training programme, with several new workshops planned from late 2026 onwards.\nTeaching materials from our previous workshops are currently available to browse here. Many of the materials from our upcoming workshops will also be available as self-paced learning resources on our Modules page, which you will be able to access at any time. We are actively developing these new modules, so be sure to check back regularly and keep an eye on our social media pages for additional content.\nIf you have any questions or are interested in helping us organise future workshops, please contact us at info@palaeoverse.org.\n\n\n\n\n\n\n\n\n\n\nStart date\n\n\n\nTitle\n\n\n\n\n\n\n\n\n15 February 2027\n\n\nComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and Ecology, São Paulo, Brazil\n\n\n\n\n\n\n17 May 2027\n\n\nWorkshop at Institut de Ciències del Mar, Barcelona, Spain\n\n\n\n\n\n\n7 June 2027\n\n\nWorkshop at University of Edinburgh, United Kingdom\n\n\n\n\n\n\n2 August 2027\n\n\nCPEG 2027 - Introduction to R and RStudio, London, United Kingdom\n\n\n\n\n\n\n9 August 2027\n\n\nWorkshop at University College London, United Kingdom\n\n\n\n\n\n\n11 October 2027\n\n\nWorkshop at Nanjing University, China\n\n\n\n\n\n\nNo matching items"
+    "text": "We organise in-person and online workshops covering a wide range of topics such as:\n\nUsing the Palaeoverse R packages\nData visualisation with ggplot2\nDebugging R code\nDeveloping your own R packages\n\nWe have workshops designed for all experience levels, from complete beginners who are learning R for the first time, to experienced users who are looking to develop new skills. To date, we have trained more than 150 researchers and continue to expand our training programme, with several new workshops planned from late 2026 onwards.\nTeaching materials from our previous workshops are currently available to browse here. Many of the materials from our upcoming workshops will also be available as self-paced learning resources on our Modules page, which you will be able to access at any time. We are actively developing these new modules, so be sure to check back regularly and keep an eye on our social media pages for additional content.\nIf you have any questions or are interested in helping us organise future workshops, please contact us at info@palaeoverse.org.\n\n\n\n\n\n\n\n\n\n\nStart date\n\n\n\nTitle\n\n\n\n\n\n\n\n\n15 February 2027\n\n\nComputational Skills and Open Science in Palaeontology, Evolutionary Biology, and Ecology, São Paulo, Brazil\n\n\n\n\n\n\n17 May 2027\n\n\nWorkshop at Institut de Ciències del Mar, Barcelona, Spain\n\n\n\n\n\n\n7 June 2027\n\n\nWorkshop at University of Edinburgh, United Kingdom\n\n\n\n\n\n\n2 August 2027\n\n\nGetting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom\n\n\n\n\n\n\n9 August 2027\n\n\nWorkshop at University College London, United Kingdom\n\n\n\n\n\n\n11 October 2027\n\n\nWorkshop at Nanjing University, China\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "training/lecture-series/index.html",
