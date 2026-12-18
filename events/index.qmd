@@ -22,11 +22,13 @@ gs4_deauth()
 
 our_events <- read_sheet(
   "https://docs.google.com/spreadsheets/d/1wczoSH6H9OYJNLDQaFZ6Vx97DywwtIavCawnW9a4eDw/edit?gid=0#gid=0"
-)|>
+) |>
   mutate(
-    date = as.Date(date)
-  ) |> 
-  select(type = type, date, title = event_name, extra_info = location, long, lat, link)
+    date = as.Date(date),
+    # End date, only filled in for events that last more than one day.
+    date_end = as.Date(date_end)
+  ) |>
+  select(type = type, date, date_end, title = event_name, extra_info = location, long, lat, link)
 
 lectures <- read_sheet(
   "https://docs.google.com/spreadsheets/d/1-CxROgJQ3MKTpunj429rvh7Q-_XVnnRbK4-HjaNazFI/edit?gid=679046529#gid=679046529"
@@ -77,6 +79,24 @@ type_to_css <- function(type) {
   )
 }
 
+# Helper function to format the date of an event, with its end date if there is one, e.g.
+# "February 15, 2027", "February 15–19, 2027", "May 31 – June 04, 2027" or
+# "December 30, 2027 – January 03, 2028".
+format_date_range <- function(start, end) {
+  if (is.na(end) || end == start) {
+    return(format(start, "%B %d, %Y"))
+  }
+  same_year <- format(start, "%Y") == format(end, "%Y")
+  same_month <- same_year && format(start, "%m") == format(end, "%m")
+  if (same_month) {
+    paste0(format(start, "%B %d"), "–", format(end, "%d, %Y"))
+  } else if (same_year) {
+    paste0(format(start, "%B %d"), " – ", format(end, "%B %d, %Y"))
+  } else {
+    paste0(format(start, "%B %d, %Y"), " – ", format(end, "%B %d, %Y"))
+  }
+}
+
 # Helper function to create the filter buttons at the top of the page to select the type of
 # events that we want to see.
 render_filter <- function() {
@@ -105,7 +125,7 @@ render_cards <- function(df) {
     row <- df[i, ]
     css <- type_to_css(row$type)
 
-    date_str <- format(row$date, "%B %d, %Y")
+    date_str <- format_date_range(row$date, row$date_end)
 
     # The time is only present for future lecture series
     time_str <- if (is.na(row$time)) {
@@ -216,7 +236,12 @@ map_dat <- events |>
   filter(date >= today) |>
   filter(!is.na(long) & !is.na(lat)) |>
   mutate(
-    date = format(as.Date(date), format = "%d %B %Y"),
+    # format_date_range() handles one event at a time, so we apply it row by row.
+    date = vapply(
+      seq_along(date),
+      \(i) format_date_range(date[i], date_end[i]),
+      character(1)
+    ),
     essential_info = paste0(
       "<b>", type, "</b>", "<br>", title, "<br>", date, "<br>", extra_info
     )
