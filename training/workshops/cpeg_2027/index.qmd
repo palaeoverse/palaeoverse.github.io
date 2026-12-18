@@ -1,11 +1,11 @@
 ---
-title: "CPEG 2027 - Introduction to R and RStudio, London, United Kingdom"
+title: "Getting Started with R, RStudio, and GitHub for Reproducible Research - London, United Kingdom"
 start-date: "2027-08-02"
 ---
 
 ## Overview
 
-We are running an introductory workshop on R and RStudio as part of the CPEG 2027 conference. It is aimed at researchers with no, or minimal, experience in programming who want to get started with R for their research.
+We are running an introductory workshop on R, RStudio, and GitHub as part of the 5th Crossing the Palaeontological–Ecological Gap (CPEG) Meeting and 4th Conservation Paleobiology Symposium (CPS). It is aimed at researchers with little or no programming experience who want to start using R in their research and build reproducible workflows from the outset. Participants will learn the basics of writing and running code in R, organising their work in RStudio, and using GitHub to version-control and share their projects.
 
 ## Where
 
