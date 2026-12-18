@@ -49,5 +49,5 @@ Please fill out the form provided in the link below. Registrations to attend the
 Palaeoverse maintains a [Code of Conduct](https://palaeoverse.org/about/code-of-conduct/) to establish expectations of behaviour for all events and community spaces we operate, including the Palaeoverse Workshops. We therefore ask all applicants to familiarise themselves with its content before submission.
 
 <div class="hero-buttons">
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1NgDdhM7ZZtIdHim5JRJUBUOuuCHoonnoVh3xSTk-axSxtg/viewform" class="landing-page-btn" target="_blank">Apply for this workshop <i class="bi bi-box-arrow-up-right"></i></a>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1NgDdhM7ZZtIdHim5JRJUBUOuuCHoonnoVh3xSTk-axSxtg/viewform" class="landing-page-btn" target="_blank">Register for this workshop <i class="bi bi-box-arrow-up-right"></i></a>
 </div>
