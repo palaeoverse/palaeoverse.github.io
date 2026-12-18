@@ -788,6 +788,9 @@ a.event-link .event-card {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  // The icon and label share one <span>, so the whole label (icon included)
+  // is centred in the button, also when it wraps onto two lines.
+  text-align: center;
   padding: 0.4rem 0.75rem;
   border: 1px solid currentColor;
   border-radius: 4px;
@@ -798,10 +801,6 @@ a.event-link .event-card {
 
   .bi {
     font-size: 0.85em;
-    // Bootstrap Icons' default vertical-align: -0.125em is ignored inside a
-    // flex container, so nudge the glyph back down to line up with the label.
-    line-height: 1;
-    transform: translateY(0.07em);
   }
 
   &:hover {
