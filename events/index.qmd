@@ -151,9 +151,13 @@ render_cards <- function(df) {
     }
     if (row$type != "Lecture Series") {
       button <- if (has_link) {
+        # Only open external links (starting with "http") in a new tab. Internal
+        # pages (e.g. "/events/my-workshop/") open in the same tab.
+        target <- if (grepl("^https?://", row$link)) ' target="_blank"' else ""
         sprintf(
-          '<a class="event-card-btn" href="%s" target="_blank"><span><i class="bi bi-info-circle"></i>&nbsp;More info</span></a>',
-          row$link
+          '<a class="event-card-btn" href="%s"%s><span><i class="bi bi-info-circle"></i>&nbsp;More info</span></a>',
+          row$link,
+          target
         )
       } else {
       ""
