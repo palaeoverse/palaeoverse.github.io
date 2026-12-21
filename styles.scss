@@ -809,8 +809,11 @@ a.event-link .event-card {
     text-decoration: none;
   }
 
-  // Only recolor the icon on hover; don't give it its own background.
-  &:hover .bi {
+  // The card rules (e.g. `.event-workshop *`) make every element inside the
+  // card white, including the label <span> and the icon. Recolor them on hover
+  // so they stay readable on the white background. Only the button itself gets
+  // a background.
+  &:hover * {
     color: $body-color;
   }
 }
