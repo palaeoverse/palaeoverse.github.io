@@ -8,10 +8,12 @@ execute:
   echo: false
   message: false
   warning: false
+engine: knitr
 ---
 
 <!-- Custom CSS for the resources table -->
-```{css}
+```{=html}
+<style>
 .rt-td-inner > a {
   color: inherit !important;
 }
@@ -105,12 +107,19 @@ the rows. */
   margin-right: 6px;
 }
 
+/* Quarto 2 doesn't add "page-columns page-full" to <main> when it contains a
+.column-screen, so <main> must span the screen itself for the table to be wide. */
+#quarto-document-content {
+  grid-column: screen-start / screen-end;
+}
+
 /* We want the page title to be left aligned, just like the text. */
 #title-block-header {
   grid-column: screen-start / screen-end;
   padding-left: 5%;
   padding-right: 5%;
 }
+</style>
 ```
 
 

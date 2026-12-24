@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 
-# Write _sidebars.yml: one sidebar for every module that has a _sidebar.yml.
+# Write _metadata.yml: one sidebar for every module that has a _sidebar.yml.
 #
 # A module's _sidebar.yml lists its pages in the format of Quarto's sidebar
 # `contents`, with paths relative to the module directory, e.g.
@@ -12,8 +12,8 @@
 #     contents:
 #       - appendix/exercise1.qmd
 #
-# Quarto only reads sidebar definitions from the project config, so _quarto.yml
-# pulls this file in with `metadata-files: [_sidebars.yml]`. Register this as
+# Quarto 2 doesn't support `metadata-files`, but applies the root _metadata.yml
+# to every page and reads it after pre-render scripts. Register this as
 # `pre-render` so it runs before every render.
 #
 # Usage: Rscript sync_sidebars.r [modules_dir ...]   (run from the project root)
@@ -24,7 +24,7 @@ library(yaml)
 
 args <- commandArgs(trailingOnly = TRUE)
 modules_dir <- if (length(args) > 0) args else "."
-out <- "_sidebars.yml"
+out <- "_metadata.yml"
 
 # make the local paths of a sidebar item relative to the project root
 prefix <- function(item, dir) {

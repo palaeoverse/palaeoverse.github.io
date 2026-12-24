@@ -484,7 +484,7 @@ Note, the first time we use `palaeorotate()` in each new session with `method = 
 head(reefs)
 ```
 
-When multiple models are called, the name of the model is added as a suffix to "p_lng_*" and "p_lat_*".
+When multiple models are called, the name of the model is added as a suffix to "p\_lng\_\*" and "p\_lat\_\*".
 
 ::: {.callout-caution}
 ## Exercise 6: How far did the reefs move?
@@ -739,7 +739,7 @@ Jones, L. A., Domeier, M. A Phanerozoic gridded dataset for palaeogeographic rec
 
 Kiessling, W. (2001). Paleoclimatic significance of Phanerozoic reefs. *Geology*, 29, 751--754. DOI: [10.1130/0091-7613(2001)029%3C0751:PSOPR%3E2.0.CO;2](https://doi.org/10.1130/0091-7613(2001)029%3C0751:PSOPR%3E2.0.CO;2).
 
-Kiessling, W. & Krause, M. C. (2022). PaleoReefs Database (PARED) (1.0) [Data set]. DOI: [10.5281/zenodo.6037852](https://doi.org/10.5281/zenodo.6037852).
+Kiessling, W. & Krause, M. C. (2022). PaleoReefs Database (PARED) (1.0) \[Data set\]. DOI: [10.5281/zenodo.6037852](https://doi.org/10.5281/zenodo.6037852).
 
 Merdith, A., Williams, S. E., Collins, A. S., Tetley, M. G., Mulder, J. A., Blades, M. L., Young, A., Armistead, S. E., Cannon, J., Zahirovic, S., & Müller, R. D. (2021). Extending full-plate tectonic models into deep time: Linking the Neoproterozoic and the Phanerozoic. *Earth-Science Reviews*, 214, 103477. DOI: [10.1016/j.earscirev.2020.103477](https://doi.org/10.1016/j.earscirev.2020.103477).
 
