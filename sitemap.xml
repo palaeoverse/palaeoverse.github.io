@@ -1,143 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://palaeoverse.org/about/people/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/about/sponsors/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/about/about-us/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.095Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/contribute/general-guide/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.095Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/events/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.095Z</lastmod>
+    <loc>https://palaeoverse.org/zulip/join-zulip/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
   </url>
   <url>
     <loc>https://palaeoverse.org/resources/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.095Z</lastmod>
+    <lastmod>2027-01-01T08:04:23.277Z</lastmod>
   </url>
   <url>
-    <loc>https://palaeoverse.org/zulip/user-guide/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.135Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/mentorship-scheme/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.096Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/workshops/edinburgh_2027/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/workshops/nanjing_2027/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/workshops/sao_paulo_2027/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/browser_reprex/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.114Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.116Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/piping/index-slides.html</loc>
-    <lastmod>2026-12-31T08:04:26.129Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/palaeoverse/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.126Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/palaeoverse/phanerozoic-reefs.html</loc>
-    <lastmod>2026-12-31T08:04:26.126Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/ggplot/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.116Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/ggplot/index-slides.html</loc>
-    <lastmod>2026-12-31T08:04:26.116Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/palaeoverse/introduction-slides.html</loc>
-    <lastmod>2026-12-31T08:04:26.126Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/palaeoverse/introduction.html</loc>
-    <lastmod>2026-12-31T08:04:26.126Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/palaeoverse/tetrapod-biodiversity.html</loc>
-    <lastmod>2026-12-31T08:04:26.127Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/piping/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.129Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/modules/browser_reprex/index-slides.html</loc>
-    <lastmod>2026-12-31T08:04:26.114Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/workshops/cpeg_2027/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
-  </url>
-  <url>
-    <loc>https://palaeoverse.org/training/workshops/london_2027/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
+    <loc>https://palaeoverse.org/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.277Z</lastmod>
   </url>
   <url>
     <loc>https://palaeoverse.org/training/workshops/barcelona_2027/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
   </url>
   <url>
     <loc>https://palaeoverse.org/training/workshops/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.130Z</lastmod>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
   </url>
   <url>
-    <loc>https://palaeoverse.org/training/lecture-series/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.096Z</lastmod>
+    <loc>https://palaeoverse.org/training/workshops/edinburgh_2027/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
   </url>
   <url>
-    <loc>https://palaeoverse.org/zulip/join-zulip/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.131Z</lastmod>
+    <loc>https://palaeoverse.org/training/mentorship-scheme/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.278Z</lastmod>
   </url>
   <url>
-    <loc>https://palaeoverse.org/contribute/detailed-tutorial/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
+    <loc>https://palaeoverse.org/training/modules/palaeoverse/tetrapod-biodiversity.html</loc>
+    <lastmod>2027-01-01T08:04:23.311Z</lastmod>
   </url>
   <url>
-    <loc>https://palaeoverse.org/our-packages/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.095Z</lastmod>
+    <loc>https://palaeoverse.org/training/modules/palaeoverse/phanerozoic-reefs.html</loc>
+    <lastmod>2027-01-01T08:04:23.310Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/palaeoverse/introduction.html</loc>
+    <lastmod>2027-01-01T08:04:23.310Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/browser_reprex/index-slides.html</loc>
+    <lastmod>2027-01-01T08:04:23.298Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/piping/index-slides.html</loc>
+    <lastmod>2027-01-01T08:04:23.313Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/ggplot/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.300Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/ggplot/index-slides.html</loc>
+    <lastmod>2027-01-01T08:04:23.300Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/about/people/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.269Z</lastmod>
   </url>
   <url>
     <loc>https://palaeoverse.org/about/governance/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
+    <lastmod>2027-01-01T08:04:23.269Z</lastmod>
   </url>
   <url>
     <loc>https://palaeoverse.org/about/ai-policy/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
+    <lastmod>2027-01-01T08:04:23.269Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/contribute/general-guide/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.277Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/contribute/detailed-tutorial/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.270Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/about/about-us/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.269Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/about/sponsors/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.269Z</lastmod>
   </url>
   <url>
     <loc>https://palaeoverse.org/about/code-of-conduct/index.html</loc>
-    <lastmod>2026-12-31T08:04:26.087Z</lastmod>
+    <lastmod>2027-01-01T08:04:23.269Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/events/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.277Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.300Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/piping/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.313Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/browser_reprex/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.298Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/palaeoverse/introduction-slides.html</loc>
+    <lastmod>2027-01-01T08:04:23.310Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/modules/palaeoverse/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.310Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/lecture-series/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.278Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/workshops/nanjing_2027/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/workshops/sao_paulo_2027/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/workshops/london_2027/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/training/workshops/cpeg_2027/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.315Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/our-packages/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.277Z</lastmod>
+  </url>
+  <url>
+    <loc>https://palaeoverse.org/zulip/user-guide/index.html</loc>
+    <lastmod>2027-01-01T08:04:23.320Z</lastmod>
   </url>
 </urlset>
